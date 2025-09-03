@@ -1,6 +1,6 @@
 import json
 
-input_file = "yelp_academic_dataset_review.json"  # Your 5GB JSON file
+input_file = "yelp_academic_dataset_review.json"
 output_prefix = "split_file_"  # Prefix for output files
 num_files = 10  # Number of files to split into
 
@@ -12,7 +12,7 @@ lines_per_file = total_lines // num_files  # Lines per split file
 
 print(f"Total lines: {total_lines}, Lines per file: {lines_per_file}")
 
-# Now split into multiple smaller files
+# split into multiple smaller files
 with open(input_file, "r" , encoding="utf8") as f:
     for i in range(num_files):
         output_filename = f"{output_prefix}{i+1}.json"
